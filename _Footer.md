@@ -1,2 +1,2 @@
 ---
-Build Charming App - Libraries from [In The Hand Ltd](http://inthehand.com)
+Build Charming Mobile Apps - Libraries from [In The Hand Ltd](http://inthehand.com)
