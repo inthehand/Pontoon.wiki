@@ -5,3 +5,5 @@ These libraries exist to simplify building mobile apps across Windows and Xamari
 The NuGet package contains a PCL containing the shared API and specific implementations for Windows Phone 8.0*, Windows Phone 8.1, Windows Phone Silverlight 8.1, Windows 8.1, Windows UWP, Windows desktop (Win32), Xamarin iOS and Xamarin Android
 
 * Windows Phone 8.0 is currently excluded as we work around some compatibility issues.
+
+Full API Documentation is available at [inthehand.github.io](http://inthehand.github.io)
